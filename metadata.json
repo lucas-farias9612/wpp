@@ -1,0 +1,5 @@
+{
+  "name": "WPP-CRM Architecture & Dashboard",
+  "description": "A professional CRM and Kanban dashboard prototype for WhatsApp integration using WPPConnect architecture, featuring real-time messaging simulations and architectural documentation.",
+  "requestFramePermissions": []
+}
